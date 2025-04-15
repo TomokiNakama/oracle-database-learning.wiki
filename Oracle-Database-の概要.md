@@ -44,7 +44,7 @@ Database Management System(DBMS)の一つ。DBMSとはデータベースを作�
 |                                  | ROLLBACK            | トランザクションの取り消し   |
 |                                  | SAVEPOINT           | 復帰点を設定(ROLLBACK TOで戻る) |
 
-## SQL*PlusでのSQL実行
+### SQL*PlusでのSQL実行
 
 SQL*PlusはOracleに付属するコマンドラインベースのデータベース管理ツール
 
