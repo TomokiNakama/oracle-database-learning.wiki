@@ -231,3 +231,7 @@ PDBは「従来のOracle DBに相当するもの」で、アプリケーショ�
 | 初期化パラメータファイル | 初期化パラメータのリストおよび各パラメータ値が格納される |
 | パスワードファイル | SYSDBAなどの管理権限を持つユーザのパスワードを管理する |
 | アーカイブログファイル(アーカイブREDOログファイル) | REDOログファイルのコピー。データベースに対する過去の変更履歴を保持する |
+
+![image](https://github.com/user-attachments/assets/4abfad46-dc7a-4424-bafc-88ddf23b0c00)
+
+これまでの相関図 引用:https://github.com/user-attachments/assets/4abfad46-dc7a-4424-bafc-88ddf23b0c00
